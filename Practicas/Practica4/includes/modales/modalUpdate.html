@@ -1,0 +1,38 @@
+
+    <!-- Modal Update (Agregado para que el script lo encuentre) -->
+    <div class="modal fade" id="modalUpdate" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modalUpdateLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <form action="backend/productos/update.php" method="POST">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="modalUpdateLabel">Actualizar Producto</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <input type="hidden" name="originalCodigo" id="originalCodigo">
+                        <!-- Usamos IDs con prefijo 'update' para evitar conflictos con el modal de insertar -->
+                        <div class="mb-3">
+                            <label for="updateCodigoProducto" class="form-label">Código</label>
+                            <input type="text" class="form-control" name="codigo" id="updateCodigoProducto" readonly>
+                        </div>
+                        <div class="mb-3">
+                            <label for="updateNombreProducto" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" name="nombre" id="updateNombreProducto" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="updateCosto" class="form-label">Costo</label>
+                            <input type="number" step="0.01" class="form-control" name="costo" id="updateCosto" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="updateDescripcion" class="form-label">Descripción</label>
+                            <textarea class="form-control" name="descripcion" id="updateDescripcion" required></textarea>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <button type="submit" class="btn btn-warning" id="btnEditar">Guardar Cambios</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>

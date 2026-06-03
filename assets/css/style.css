@@ -1,0 +1,11 @@
+.profile-img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.hero-section {
+    background-color: #f8f9fa;
+    padding: 60px 0;
+}

@@ -1,0 +1,177 @@
+/* Variables para cambiar colores fácilmente */
+:root {
+    --primary-color: #4361ee;
+    --secondary-color: #3f37c9;
+    --bg-body: #298aea;
+    --card-bg: #ffffff;
+    --text-main: #2b2d42;
+    --border-radius: 12px;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Contenedores Principales */
+.header,
+.footer {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+    border: none;
+    /* Quitamos el borde sólido por algo más limpio */
+}
+
+.header h1 {
+    margin: 0;
+    color: var(--primary-color);
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Flexbox Responsivo */
+.container {
+    display: flex;
+    flex-direction: column;
+    /* Por defecto para móviles */
+    gap: 20px;
+    margin-bottom: 20px;
+    padding: 0;
+    border: none;
+}
+
+/* Sidebar (list-group) */
+.list-group {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+}
+
+.list-group ul {
+    list-style: none;
+    padding: 0;
+}
+
+.list-group li {
+    padding: 10px 20px;
+    border-bottom: 1px solid #edf2f7;
+    transition: all 0.3s;
+}
+
+.list-group li:hover {
+    background-color: #f1f5f9;
+    color: var(--primary-color);
+    padding-left: 20px;
+}
+
+/* Área de Tabla (article) */
+.article {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: 25px;
+    flex: 4;
+    overflow-x: auto;
+    /* Permite scroll horizontal en tablas si el celular es muy chico */
+}
+
+/* Botón de Registro */
+.button {
+    margin-bottom: 25px;
+    text-align: right;
+}
+
+.btn-primary {
+    background-color: var(--primary-color) !important;
+    border: none !important;
+    padding: 10px 25px !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    transition: transform 0.2s !important;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(67, 97, 238, 0.3);
+}
+
+/* Tabla Estilizada */
+.table {
+    border-collapse: separate;
+    border-spacing: 0 8px;
+    /* Espaciado entre filas */
+    width: 100%;
+
+}
+
+.table thead th {
+    background-color: #f1f5f9;
+    border: none;
+    color: #64748b;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    padding: 15px;
+}
+
+.table tbody tr {
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    transition: background-color 0.3s;
+    text-align: center;
+}
+
+.table tbody tr:hover {
+    background-color: #f8fafc !important;
+}
+
+.table td {
+    padding: 15px;
+    border: none;
+    vertical-align: middle;
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+/* --- MEDIA QUERIES (RESPONSIVIDAD) --- */
+
+/* Tablets y Escritorio (Pantallas mayores a 768px) */
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        /* Aquí se ponen uno al lado del otro */
+    }
+
+    body {
+        padding: 40px;
+    }
+}
+
+/* Ajustes para pantallas muy pequeñas */
+@media (max-width: 480px) {
+    .article {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 1.5rem;
+    }
+}

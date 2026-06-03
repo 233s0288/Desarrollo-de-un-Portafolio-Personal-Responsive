@@ -1,0 +1,21 @@
+ <!-- Modal Delete (Agregado para que el script lo encuentre) -->
+    <div class="modal fade" id="modalDelete" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modalDeleteLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <form action="backend/productos/delete.php" method="POST">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="modalDeleteLabel">Eliminar Producto</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <input type="hidden" name="codigo" id="deleteCodigoProducto">
+                        <p>¿Está seguro de que desea eliminar el producto?</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                        <button type="button" class="btn btn-danger" id="btnconfirmar">Eliminar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
